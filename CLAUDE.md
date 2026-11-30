@@ -9,7 +9,8 @@ As tarefas vivem no **Linear**. O repositório guarda o contexto: atas, specs, p
 
 | Local | Conteúdo |
 |---|---|
-| `entrada/` | Reuniões novas (`.md`) ainda não processadas. **Único lugar onde o usuário solta arquivos.** |
+| **Wispr Flow** | Fonte principal das reuniões (Notetaker). O agente busca as reuniões finalizadas pelo conector Wispr Flow e salva cada uma em `entrada/`. |
+| `entrada/` | Reuniões novas (`.md`) ainda não processadas: as baixadas do Wispr e as que o usuário soltar aqui (Copy as Markdown, Gemini, ditado). **Único lugar onde o usuário solta arquivos.** |
 | `processadas/` | Reuniões já lidas (movidas de `entrada/` após o processamento). Nunca editar. |
 | `atas/` | Uma ata por reunião: `AAAA-MM-DD_<tema>.md`. |
 | `perfil.md` | Quem sou eu e quais frentes são minhas. Define o escopo de specs e tarefas. |
@@ -18,6 +19,7 @@ As tarefas vivem no **Linear**. O repositório guarda o contexto: atas, specs, p
 | **Linear** (time `AGE`) | **Fonte da verdade das tarefas** abertas e concluídas. Acesso pelo conector Linear. |
 | `tarefas/backlog.md` | **Espelho** das tarefas abertas do Linear, gerado pelo agente. Não editar à mão. |
 | `tarefas/concluidas/AAAA-MM.md` | Histórico das tarefas concluídas, por mês de conclusão. |
+| `tarefas/wispr-processadas.md` | Registro dos IDs de reuniões do Wispr já processadas (idempotência). Só acrescentar linhas. |
 | `tarefas/diario/AAAA-MM-DD.md` | Plano do dia gerado em cada execução. |
 | `tarefas/relatorios/AAAA-MM-DD_pendencias.md` | Relatório de pendências (agendado às 08:00 em dias úteis). |
 | `templates/` | Modelos de ata, spec e backlog. Seguir sempre. |
