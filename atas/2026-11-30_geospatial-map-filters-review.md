@@ -47,7 +47,7 @@ que muda com a subida da versão Latam e dos próximos passos do produto.
 ## Dúvidas em aberto
 - ~~Quem é o "Speaker 2"?~~ Resolvida: Speaker 2 = Elias [fonte: usuário 2026-11-30]
 - A verificação do IBGE é do Sandro ou do Elias? (T-0023)
-- O standby da T-0008 (até 02/12) também vale para o Data Quality e a documentação? (T-0024)
+- ~~O standby da T-0008 vale para a T-0024?~~ Resolvida: sim, retomar em 2026-12-02 [fonte: usuário 2026-11-30]
 - Esta reunião é a "reunião com o Lucas sobre acesso/comportamento do Geonat" prevista na T-0011?
 - Qual é o nome do grupo de acesso já configurado? Ele responde a dúvida "Gescon ou Gesc Espanac"? (spec D-01)
 
