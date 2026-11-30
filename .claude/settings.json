@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\BlueShift\\Documents\\AgenteTarefas\\scripts\\sync-github.ps1", "pull"],
+            "timeout": 60,
+            "statusMessage": "Sincronizando com o GitHub (pull)..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\BlueShift\\Documents\\AgenteTarefas\\scripts\\sync-github.ps1", "push"],
+            "timeout": 90,
+            "statusMessage": "Enviando alterações ao GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}
