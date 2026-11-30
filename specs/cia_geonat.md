@@ -58,10 +58,11 @@ A versão Latam é a que vai para produção, com meta de iniciar dezembro. [fon
 | D-01 | Qual é o grupo de acesso correto para a versão Latam: Gescon ou Gesc Espanac? | Elias / Lucas | Aberta (T-0011, T-0026) | Parcial: o acesso será por um grupo já configurado; o nome será enviado junto com o caminho do chamado [fonte: 2026-11-30_geospatial-map-filters-review] |
 | D-02 | Quem executa a remoção do `V2` e o reprocessamento? Qual é o prazo para a produção? | Elias | Aberta (T-0008) | Parcial: meta de iniciar dezembro; quem executa segue sem resposta [fonte: 2026-11-30_geospatial-map-filters-review] |
 | D-03 | Objetivo de negócio, consumidores, SLA e checks de qualidade | A definir | Aberta | Parcial: consumidores iniciais definidos (seção 2) [fonte: 2026-11-30_geospatial-map-filters-review] |
-| D-04 | Quem é o "Speaker 2" responsável pelos ajustes visuais e pelo caminho do chamado? | Sandro | Aberta (T-0025, T-0026) | |
+| D-04 | Quem é o "Speaker 2" responsável pelos ajustes visuais e pelo caminho do chamado? | Sandro | Resolvida | Speaker 2 = Elias [fonte: usuário 2026-11-30] |
 
 ## Histórico
 | Data | Alteração | Fonte |
 |---|---|---|
 | 2026-11-30 | Criação | 2026-11-30_sync-tecnica-celula-analitica |
 | 2026-11-30 | Consumidores, governança de acesso, RN-02 a RN-04, fonte IBGE, meta de produção, Data Quality; D-01 a D-03 com resposta parcial; nova D-04 | 2026-11-30_geospatial-map-filters-review |
+| 2026-11-30 | D-04 resolvida: Speaker 2 = Elias (T-0025, T-0026) | usuário 2026-11-30 |

@@ -1,13 +1,13 @@
 # Ata — Geospatial Map Filters Review (Geonat)
 
 - **Data:** 2026-11-30
-- **Participantes (identificados pelo Wispr):** Sandro Leal, Leonardo Arroyo Santos, Lucas Alves, Speaker 2 e Speaker 3 (não identificados). O Elias é citado pelo nome na conversa ([13:31], [23:41], [28:40]), mas não aparece como falante identificado.
+- **Participantes:** Sandro Leal, Leonardo Arroyo Santos, Lucas Alves, Elias Froehlich (Speaker 2, identificado pelo usuário) e Speaker 3 (não identificado; reúne falas de mais de uma pessoa).
 - **Área / sistema:** Geonat — versão Latam
 - **Arquivo de origem:** `processadas/2026-11-30_geospatial-map-filters-review.md` (Notetaker do Wispr Flow)
 
 > **Qualidade da transcrição:** a identificação de falantes não é confiável. O resumo atribui ações ao "Speaker 2",
 > que não aparece na transcrição, e o "Speaker 3" reúne falas de pessoas diferentes. Em [01:49], uma fala rotulada
-> "Sandro Leal" pergunta "Ele está aí, Sandro?". As ações de "Speaker 2" ficaram com o responsável **não identificado**.
+> "Sandro Leal" pergunta "Ele está aí, Sandro?". O usuário identificou o "Speaker 2" como o Elias [fonte: usuário 2026-11-30].
 
 ## Contexto
 Revisão dos ajustes visuais do Geonat (camada de municípios e KPIs sobrepostos ao mapa), da governança de acesso
@@ -34,19 +34,19 @@ que muda com a subida da versão Latam e dos próximos passos do produto.
 ## Ações
 | Ação | Responsável | Prazo | Tarefa |
 |---|---|---|---|
-| Verificar se a POF do IBGE alterou versões dos dados usados no Geonat | Sandro (aviso dirigido a ele em [39:05]; resumo atribui a Speaker 2) | — | T-0023 |
+| Verificar se a POF do IBGE alterou versões dos dados usados no Geonat | Sandro (aviso do Elias a ele em [39:05]; resumo atribui ao Elias) | — | T-0023 |
 | Finalizar Data Quality e documentação do Geonat para a subida Latam | Sandro | essa semana (até 2026-12-04) | T-0024 |
-| Exibir camada de município só no nível município e ajustar KPIs (tamanho + esconder/mostrar) | Speaker 2 (não identificado) | com a versão Latam | T-0025 |
-| Enviar caminho do chamado, nome do grupo e texto padrão de solicitação de acesso | Speaker 2 (não identificado) | — | T-0026 |
+| Exibir camada de município só no nível município e ajustar KPIs (tamanho + esconder/mostrar) | Elias (Speaker 2) | com a versão Latam | T-0025 |
+| Enviar caminho do chamado, nome do grupo e texto padrão de solicitação de acesso | Elias (Speaker 2) | — | T-0026 |
 | Gerar e enviar a lista inicial de usuários (diretoria e excelência) | Leonardo Arroyo Santos | — | T-0027 |
 | Pesquisar e enviar a configuração em polegadas da tela do notebook | Leonardo Arroyo Santos | — | — |
 | Enviar e-mail de divulgação do Geonat com instruções de chamado | Leonardo Arroyo Santos | hoje ou amanhã de manhã | — |
 | Centralizar dúvidas e sugestões dos usuários e registrar no backlog do produto | Leonardo Arroyo Santos | contínuo | — |
-| Enviar o vídeo da versão Latam apresentado à arquitetura da Databricks | Speaker 2 (não identificado) | — | — |
+| Enviar o vídeo da versão Latam apresentado à arquitetura da Databricks | Elias (Speaker 2) | — | — |
 
 ## Dúvidas em aberto
-- Quem é o "Speaker 2" responsável pelos ajustes visuais, pelo caminho do chamado e pelo vídeo? (T-0025, T-0026)
-- A verificação do IBGE é do Sandro ou do Speaker 2? (T-0023)
+- ~~Quem é o "Speaker 2"?~~ Resolvida: Speaker 2 = Elias [fonte: usuário 2026-11-30]
+- A verificação do IBGE é do Sandro ou do Elias? (T-0023)
 - O standby da T-0008 (até 02/12) também vale para o Data Quality e a documentação? (T-0024)
 - Esta reunião é a "reunião com o Lucas sobre acesso/comportamento do Geonat" prevista na T-0011?
 - Qual é o nome do grupo de acesso já configurado? Ele responde a dúvida "Gescon ou Gesc Espanac"? (spec D-01)
