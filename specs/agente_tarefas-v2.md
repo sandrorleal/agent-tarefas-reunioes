@@ -271,7 +271,7 @@ pode fazer é retomar standby vencido.
 
 | # | Decisão | Seção | Status |
 |---|---|---|---|
-| D-01 | Como o conteúdo sai do Wispr e como a reunião é identificada | 2.2, 3.1 | **Decidida:** conector oficial Wispr Flow (claude.ai). A skill busca reuniões próprias finalizadas (`search_meetings`), baixa resumo + transcrição para `entrada/` e controla pelo Wispr ID em `tarefas/wispr-processadas.md`. "Copy as Markdown" continua aceito. Limitações testadas: título pode vir vazio, transcrição sem horários, "Speaker N" sem nome sem calendário conectado. [fonte: teste 2026-11-30] |
+| D-01 | Como o conteúdo sai do Wispr e como a reunião é identificada | 2.2, 3.1 | **Decidida:** conector oficial Wispr Flow (claude.ai). Seleção **manual**: o usuário indica a reunião no comando (título, data, link ou ID; `listar reuniões do Wispr` mostra só metadados). A skill baixa resumo + transcrição da reunião escolhida para `entrada/` e controla pelo Wispr ID em `tarefas/wispr-processadas.md`. "Copy as Markdown" continua aceito. Limitações testadas: título pode vir vazio, transcrição sem horários, "Speaker N" sem nome sem calendário conectado. [fonte: teste 2026-11-30] |
 | D-02 | Workspace, time e projeto do Linear, e meio de acesso | 2.2, 3.2 | **Decidida:** workspace `agentes-tarefas`, time `AGE`, um projeto por frente minha; conector Linear oficial (claude.ai) [fonte: usuário 2026-11-30] |
 | D-03 | Status v1 ↔ estados do Linear | 3.2 | **Decidida:** Todo, In Progress, Blocked, Waiting, Backlog (= Standby), Done. Tabela no `CLAUDE.md` [fonte: usuário 2026-11-30] |
 | D-04 | Prioridade e Tipo no Linear | 3.2 | **Decidida:** P1/P2/P3 → High/Medium/Low; Tipo → grupo de rótulos "Tipo" [fonte: usuário 2026-11-30] |
@@ -290,3 +290,4 @@ Prioridade: 1) restrições e proibições; 2) saídas exigidas; 3) exemplos e r
 | 2026-11-30 | Criação, com os valores da v1 preenchidos | usuário (chat) |
 | 2026-11-30 | Linear conectado e adotado como fonte da verdade (D-02 a D-07) | usuário (chat) |
 | 2026-11-30 | Conector Wispr Flow testado e adotado (D-01) | usuário (chat) |
+| 2026-11-30 | Busca no Wispr passa a ser só por indicação do usuário | usuário (chat) |

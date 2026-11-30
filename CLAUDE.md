@@ -9,7 +9,7 @@ As tarefas vivem no **Linear**. O repositório guarda o contexto: atas, specs, p
 
 | Local | Conteúdo |
 |---|---|
-| **Wispr Flow** | Fonte principal das reuniões (Notetaker). O agente busca as reuniões finalizadas pelo conector Wispr Flow e salva cada uma em `entrada/`. |
+| **Wispr Flow** | Fonte principal das reuniões (Notetaker). O agente só busca uma reunião quando o usuário a indica no comando (`processar reunião do Wispr ...`); a lista é vista com `listar reuniões do Wispr`. A reunião escolhida é salva em `entrada/`. |
 | `entrada/` | Reuniões novas (`.md`) ainda não processadas: as baixadas do Wispr e as que o usuário soltar aqui (Copy as Markdown, Gemini, ditado). **Único lugar onde o usuário solta arquivos.** |
 | `processadas/` | Reuniões já lidas (movidas de `entrada/` após o processamento). Nunca editar. |
 | `atas/` | Uma ata por reunião: `AAAA-MM-DD_<tema>.md`. |
