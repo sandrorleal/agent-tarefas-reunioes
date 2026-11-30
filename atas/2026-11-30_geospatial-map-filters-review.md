@@ -34,7 +34,7 @@ que muda com a subida da versão Latam e dos próximos passos do produto.
 ## Ações
 | Ação | Responsável | Prazo | Tarefa |
 |---|---|---|---|
-| Verificar se a POF do IBGE alterou versões dos dados usados no Geonat | Sandro (aviso do Elias a ele em [39:05]; resumo atribui ao Elias) | — | T-0023 |
+| Verificar se a POF do IBGE alterou versões dos dados usados no Geonat | Sandro e Elias [fonte: usuário 2026-11-30] | — | T-0023 |
 | Finalizar Data Quality e documentação do Geonat para a subida Latam | Sandro | essa semana (até 2026-12-04) | T-0024 |
 | Exibir camada de município só no nível município e ajustar KPIs (tamanho + esconder/mostrar) | Elias (Speaker 2) | com a versão Latam | T-0025 |
 | Enviar caminho do chamado, nome do grupo e texto padrão de solicitação de acesso | Elias (Speaker 2) | — | T-0026 |
@@ -46,9 +46,9 @@ que muda com a subida da versão Latam e dos próximos passos do produto.
 
 ## Dúvidas em aberto
 - ~~Quem é o "Speaker 2"?~~ Resolvida: Speaker 2 = Elias [fonte: usuário 2026-11-30]
-- A verificação do IBGE é do Sandro ou do Elias? (T-0023)
+- ~~A verificação do IBGE é do Sandro ou do Elias?~~ Resolvida: dos dois [fonte: usuário 2026-11-30]
 - ~~O standby da T-0008 vale para a T-0024?~~ Resolvida: sim, retomar em 2026-12-02 [fonte: usuário 2026-11-30]
-- Esta reunião é a "reunião com o Lucas sobre acesso/comportamento do Geonat" prevista na T-0011?
+- ~~Esta reunião é a reunião com o Lucas da T-0011?~~ Resolvida: sim, T-0011 concluída [fonte: usuário 2026-11-30]
 - Qual é o nome do grupo de acesso já configurado? Ele responde a dúvida "Gescon ou Gesc Espanac"? (spec D-01)
 
 ## Outras frentes (fora do meu escopo)

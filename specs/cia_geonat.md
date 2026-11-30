@@ -55,7 +55,7 @@ A versão Latam é a que vai para produção, com meta de iniciar dezembro. [fon
 ## 10. Dúvidas em aberto
 | # | Dúvida | Para quem | Status | Resposta [fonte] |
 |---|---|---|---|---|
-| D-01 | Qual é o grupo de acesso correto para a versão Latam: Gescon ou Gesc Espanac? | Elias / Lucas | Aberta (T-0011, T-0026) | Parcial: o acesso será por um grupo já configurado; o nome será enviado junto com o caminho do chamado [fonte: 2026-11-30_geospatial-map-filters-review] |
+| D-01 | Qual é o grupo de acesso correto para a versão Latam: Gescon ou Gesc Espanac? | Elias / Lucas | Aberta (T-0026; T-0011 concluída em 2026-11-30) | Parcial: o acesso será por um grupo já configurado; o nome será enviado junto com o caminho do chamado [fonte: 2026-11-30_geospatial-map-filters-review] |
 | D-02 | Quem executa a remoção do `V2` e o reprocessamento? Qual é o prazo para a produção? | Elias | Aberta (T-0008) | Parcial: meta de iniciar dezembro; quem executa segue sem resposta [fonte: 2026-11-30_geospatial-map-filters-review] |
 | D-03 | Objetivo de negócio, consumidores, SLA e checks de qualidade | A definir | Aberta | Parcial: consumidores iniciais definidos (seção 2) [fonte: 2026-11-30_geospatial-map-filters-review] |
 | D-04 | Quem é o "Speaker 2" responsável pelos ajustes visuais e pelo caminho do chamado? | Sandro | Resolvida | Speaker 2 = Elias [fonte: usuário 2026-11-30] |
