@@ -267,19 +267,19 @@ pode fazer é retomar standby vencido.
 
 ---
 
-## 12. Decisões pendentes
+## 12. Decisões
 
-| # | Decisão | Seção |
-|---|---|---|
-| D-01 | Como o conteúdo das reuniões sai do Wispr e como a reunião diária é identificada | 2.2, 3.1 |
-| D-02 | Workspace, time e projeto do Linear, e o meio de acesso | 2.2, 3.2 |
-| D-03 | Correspondência entre os status da v1 e os estados do Linear | 3.2 |
-| D-04 | Prioridade e Tipo: campo nativo ou rótulo no Linear | 3.2 |
-| D-05 | IDs: manter `T-XXXX` ou usar o ID do Linear | 3.2 |
-| D-06 | Destino do `tarefas/backlog.md` e de `tarefas/concluidas/` | 3.2 |
-| D-07 | Atas e specs continuam em `.md`? | 7.2 |
-| D-08 | Criar e concluir no Linear exige aprovação prévia? | 6.3 |
-| D-09 | Desempenho, LGPD e retenção | 10 |
+| # | Decisão | Seção | Status |
+|---|---|---|---|
+| D-01 | Como o conteúdo sai do Wispr e como a reunião é identificada | 2.2, 3.1 | **Parcial:** Notetaker do Wispr Flow → "Copy as Markdown" → `entrada/`. Integração via MCP do Wispr ainda a testar. Nomear os falantes antes de exportar. [fonte: usuário 2026-11-30] |
+| D-02 | Workspace, time e projeto do Linear, e meio de acesso | 2.2, 3.2 | **Decidida:** workspace `agentes-tarefas`, time `AGE`, um projeto por frente minha; conector Linear oficial (claude.ai) [fonte: usuário 2026-11-30] |
+| D-03 | Status v1 ↔ estados do Linear | 3.2 | **Decidida:** Todo, In Progress, Blocked, Waiting, Backlog (= Standby), Done. Tabela no `CLAUDE.md` [fonte: usuário 2026-11-30] |
+| D-04 | Prioridade e Tipo no Linear | 3.2 | **Decidida:** P1/P2/P3 → High/Medium/Low; Tipo → grupo de rótulos "Tipo" [fonte: usuário 2026-11-30] |
+| D-05 | IDs | 3.2 | **Decidida:** ID do Linear (`AGE-N`); migradas mantêm `T-XXXX ·` no título |
+| D-06 | Destino do `backlog.md` e de `concluidas/` | 3.2 | **Decidida:** Linear é a fonte da verdade; `backlog.md` vira espelho gerado; `concluidas/AAAA-MM.md` segue como histórico [fonte: usuário 2026-11-30] |
+| D-07 | Atas e specs continuam em `.md`? | 7.2 | **Decidida:** sim, no repositório (pode ser aberto como vault do Obsidian) |
+| D-08 | Criar e concluir no Linear exige aprovação prévia? | 6.3 | Aberta. Hoje: criação automática na rotina; conclusão só com confirmação explícita (regra 5) |
+| D-09 | Desempenho, LGPD e retenção | 10 | Aberta |
 
 ## 13. Resolução de conflitos
 Prioridade: 1) restrições e proibições; 2) saídas exigidas; 3) exemplos e referências; 4) preferências.
@@ -288,3 +288,4 @@ Prioridade: 1) restrições e proibições; 2) saídas exigidas; 3) exemplos e r
 | Data | Alteração | Fonte |
 |---|---|---|
 | 2026-11-30 | Criação, com os valores da v1 preenchidos | usuário (chat) |
+| 2026-11-30 | Linear conectado e adotado como fonte da verdade (D-02 a D-07) | usuário (chat) |

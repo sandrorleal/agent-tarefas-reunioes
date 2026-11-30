@@ -1,6 +1,6 @@
 ---
 name: processar-reunioes
-description: Rotina diária do agente de tarefas. Lê as reuniões novas em entrada/, gera atas, atualiza specs de engenharia de dados e o backlog, e monta o plano do dia. Use quando o usuário pedir para processar reuniões, atualizar tarefas ou gerar o plano do dia.
+description: Rotina diária do agente de tarefas. Lê as reuniões novas em entrada/, gera atas, atualiza specs de engenharia de dados, cria e atualiza as tarefas no Linear, e monta o plano do dia. Use quando o usuário pedir para processar reuniões, atualizar tarefas ou gerar o plano do dia.
 ---
 
 # Processar reuniões
@@ -44,19 +44,27 @@ Nesse caso, avise na resposta final e sugira incluí-la no `perfil.md`. Não edi
 - Conflito com algo já registrado (ex.: usuário mudou uma regra) → registre a nova versão,
   mantenha a antiga riscada com a fonte, e crie tarefa `Dúvida` P1 se a mudança não for clara.
 
-## 4. Backlog
-Atualize `tarefas/backlog.md` (formato em `templates/backlog.md`):
-- Ação/requisito **Minha** → nova tarefa (tipo `Spec`, `Desenvolvimento`, `Dúvida`, `Validação`, `Reunião`).
-- **Dependência minha** → tarefa com status `Aguardando usuário` e o nome do responsável.
-- **Fora do escopo** → não entra no backlog. Fica só na ata, na seção "Outras frentes".
+## 4. Tarefas no Linear
+Use o conector Linear e as convenções da seção "Linear" do `CLAUDE.md` (time `AGE`).
+- Antes de criar, busque duplicatas no Linear (`list_issues` com `query`, incluindo Done). Existe aberta →
+  atualize com `save_issue` (estado, prazo, prioridade) e registre o fato novo com `save_comment`
+  citando a fonte. Não reescreva a descrição inteira.
+- Ação/requisito **Minha** → nova issue (`save_issue`): responsável `me`, estado **Todo**, rótulo de Tipo
+  (`Spec`, `Desenvolvimento`, `Dúvida`, `Validação`, `Reunião`), prioridade, due date se houver prazo,
+  projeto da frente e descrição no formato padrão.
+- **Dependência minha** → issue no estado **Waiting**, **sem responsável**, com o nome do responsável real
+  na descrição.
+- **Fora do escopo** → não entra no Linear. Fica só na ata, na seção "Outras frentes".
+- Frente minha nova com spec nova → crie o projeto no Linear (`save_project`, time `AGE`, líder `me`).
 - Toda spec nova gera ao menos a tarefa "Validar spec com usuário".
-- Atualize "Última atualização".
+- Reunião confirmou explicitamente uma entrega → conclua seguindo a skill `concluir-tarefas`.
+- Use os IDs `AGE-N` devolvidos pelo Linear na coluna "Tarefa" da ata.
 - Mova o arquivo processado: `entrada/X.md` → `processadas/X.md`.
-- Tarefas com status `Concluída` no backlog (porque a reunião confirmou a entrega ou porque o usuário editou
-  o arquivo à mão) → arquive seguindo a skill `concluir-tarefas` (destino `tarefas/concluidas/AAAA-MM.md`).
+- Regenere o espelho `tarefas/backlog.md` (seção "Espelho" do `CLAUDE.md`).
+- Sem conector Linear → siga a regra "Sem conector Linear disponível" do `CLAUDE.md`.
 
 ## 5. Plano do dia
-Gere `tarefas/diario/AAAA-MM-DD.md` com:
+Leia as tarefas abertas no Linear (ou o espelho recém-gerado) e gere `tarefas/diario/AAAA-MM-DD.md` com:
 1. **Resumo**: reuniões processadas hoje, tarefas criadas/atualizadas/concluídas.
 2. **Foco do dia**: até 5 tarefas, ordenadas por prioridade e prazo.
 3. **Atrasadas**: prazo < hoje e não concluídas.

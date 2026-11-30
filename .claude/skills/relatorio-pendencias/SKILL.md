@@ -9,20 +9,24 @@ Siga as regras do `CLAUDE.md` da raiz. Data de hoje = data do sistema.
 Raiz do projeto: `C:\Users\BlueShift\Documents\AgenteTarefas`.
 
 ## 1. Ler
-- `perfil.md`: quem sou eu (no backlog aparece como `Eu`).
-- `tarefas/backlog.md`: todas as linhas de tarefa. Todas as que estão ali são pendentes, porque as concluídas ficam em `tarefas/concluidas/`.
+- `perfil.md`: quem sou eu.
+- **Linear** (conector Linear, time `AGE`): as issues abertas (fora de Done, Canceled e Duplicate) com
+  responsável `me`. Use `list_issues` com `assignee: "me"` e os campos título, estado, prioridade,
+  due date e descrição. Converta estado e prioridade pela tabela da seção "Linear" do `CLAUDE.md`.
+- Sem conector Linear disponível → use o espelho `tarefas/backlog.md` (linhas com `Responsável = Eu`),
+  pule o passo 2 e avise na resposta final e no e-mail que os dados vêm do espelho.
 
 ## 2. Retomar standby vencido
-Para cada tarefa com status `Standby` e nota `Retomar em: AAAA-MM-DD` com data ≤ hoje:
-- troque o status para `A fazer`;
-- na nota, substitua `Retomar em: …` por `Retomada em AAAA-MM-DD (fim do standby)`;
-- atualize "Última atualização" do backlog.
+Para cada issue no estado **Backlog** com `Retomar em: AAAA-MM-DD` na descrição e data ≤ hoje:
+- mude o estado para **Todo** (`save_issue`);
+- na descrição, substitua `Retomar em: …` por `Retomada em AAAA-MM-DD (fim do standby)` (`save_issue` com `patch`).
 
-Essa é a **única** alteração permitida no backlog por esta skill. Não crie, não conclua e não mova tarefas.
+Essa é a **única** alteração permitida no Linear por esta skill. Não crie, não conclua e não mova tarefas.
+Depois, regenere o espelho `tarefas/backlog.md` (seção "Espelho" do `CLAUDE.md`).
 
 ## Escopo do relatório
-O relatório e o e-mail trazem **somente as tarefas do Sandro**, ou seja, as linhas com `Responsável = Eu`
-(ou com o nome dele, conforme o `perfil.md`). Tarefas de outras pessoas (Elias, Thiago etc.) são ignoradas:
+O relatório e o e-mail trazem **somente as tarefas do Sandro**, ou seja, as issues com responsável `me`
+no Linear. Tarefas de outras pessoas (sem responsável no Linear) são ignoradas:
 não aparecem em nenhuma seção, contagem ou alerta.
 
 ## 3. Montar o relatório
@@ -47,8 +51,9 @@ Situação: "Atrasada (N dias)" se prazo < hoje; "Vence hoje"; "Vence em N dias 
 - standby com "Retomar em: a definir".
 ```
 
+Use o ID do Linear (`AGE-N`) na coluna ID, com link para a issue.
 Ordene cada tabela por prazo (sem prazo por último) e depois por prioridade.
-Não invente prazos: sem prazo no backlog, escreva `—`.
+Não invente prazos: sem due date no Linear, escreva `—`.
 
 ## 4. Enviar por e-mail
 - Destinatário: **somente** o "E-mail para relatórios" do `perfil.md`. Nunca envie para outro endereço,
