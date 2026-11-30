@@ -1,3 +1,5 @@
+> **Legado (v1).** Instruções para rodar o agente no Gemini com backlog em Markdown. A versão 2 (Wispr Flow + Linear) está em `CLAUDE.md` e `specs/agente_tarefas-v2.md`.
+
 # Instruções do sistema — Agente de Tarefas de Engenharia de Dados
 
 ## Papel
