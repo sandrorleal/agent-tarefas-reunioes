@@ -1,13 +1,12 @@
 # Backlog
 
-Última atualização: 2026-11-30
+Última atualização: 2026-12-04
 
 > Espelho gerado do Linear (time `AGE`). Não editar à mão: a fonte da verdade é o Linear.
 
 | ID | Tarefa | Tipo | Prioridade | Status | Responsável | Prazo | Spec | Fonte | Notas |
 |---|---|---|---|---|---|---|---|---|---|
-| AGE-5 | T-0008 · Publicar a pipeline do Geonat em produção (remover sufixo V2 e reprocessar na esteira oficial) | Desenvolvimento | P1 | Standby | Eu | — | specs/cia_geonat.md | 2026-11-30_sync-tecnica-celula-analitica | Retomar em: 2026-12-02. Prioridade absoluta, segundo o Elias. Confirmar quem remove o V2 e o prazo (spec D-02). Meta de produção: início de dezembro |
-| AGE-6 | T-0024 · Finalizar Data Quality e documentação do Geonat para a subida da versão Latam | Desenvolvimento | P1 | Standby | Eu | 2026-12-04 | specs/cia_geonat.md | 2026-11-30_geospatial-map-filters-review | Retomar em: 2026-12-02. "Essa semana" = até sexta 04/12. Bloqueia a produção |
+| AGE-5 | T-0008 · Publicar a pipeline do Geonat em produção (remover sufixo V2 e reprocessar na esteira oficial) | Desenvolvimento | P2 | Aguardando usuário | Elias | 2026-12-01 | specs/cia_geonat.md | 2026-11-30_sync-tecnica-celula-analitica | Prioridade absoluta, segundo o Elias. Confirmar quem remove o V2 e o prazo (spec D-02). Meta de produção: início de dezembro |
 | AGE-7 | T-0023 · Verificar se a nova POF do IBGE (renda média, aluguel) alterou versões dos dados usados no Geonat | Validação | P3 | A fazer | Eu (com Elias) | — | specs/cia_geonat.md | 2026-11-30_geospatial-map-filters-review | Responsabilidade conjunta Sandro + Elias. A POF foi divulgada na sexta |
 | AGE-8 | T-0025 · Ajustes visuais da versão Latam: camada de município só no nível município; KPIs com tamanho por tela e esconder/mostrar | Desenvolvimento | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-11-30_geospatial-map-filters-review | Sobe junto com a versão Latam. Depende da medida em polegadas do notebook (Leonardo) |
 | AGE-9 | T-0026 · Enviar caminho do chamado, nome do grupo e texto padrão para pedir acesso ao Geonat | Dúvida | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-11-30_geospatial-map-filters-review | O acesso passa a ser por grupo com a versão Latam. Responde parte da spec D-01 |
@@ -16,3 +15,7 @@
 | AGE-12 | T-0013 · Cobrar o Vitor sobre regras e status do Samaúna Finanças | Dúvida | P3 | Aguardando usuário | Elias (Vitor) | 2026-11-30 | — | 2026-11-30_sync-tecnica-celula-analitica | Sem retorno do Vitor desde o dia 20 |
 | AGE-13 | T-0017 · Pedir acesso aos grupos de uso das tabelas do 360 e da Maia | Desenvolvimento | P3 | Aguardando usuário | Thiago | — | — | 2026-11-30_sync-tecnica-celula-analitica | Via chamado (ex.: cors product); confirmar os grupos com Ricardinho/Vitor |
 | AGE-14 | T-0018 · Enviar os e-mails de homologação ao Elias (apps que não são do Bruno) | Validação | P3 | Aguardando usuário | Thiago | — | — | 2026-11-30_sync-tecnica-celula-analitica | Novo fluxo: aprovações vão ao Elias, e não à Larissa |
+| AGE-15 | T-0001 - Ajustes dos IDNs das tabelas de transação do Vision 360 | Dúvida | P3 | Bloqueada | Eu | — | — | — | |
+| AGE-16 | T-0002 - Refatorar Produto Venda Direta GSP | Dúvida | P3 | Bloqueada | Eu | — | — | — | Reapontar origens (migração GSP para Scylla), validar e publicar em PRD |
+| AGE-17 | T-0025 - Vailidação do DQ wf_geonat_pipeline | Validação | P2 | Aguardando usuário | Eu | 2026-12-04 | — | — | Após deploy dos objetos em DEV, executar as tasks de data quality |
+| AGE-18 | Trocar as duas views intermediárias pelas fontes originais | — | Urgent (P1) | Aguardando usuário | Eu | — | — | — | `vw_mis_sell_out_loja` voltou a funcionar (2.018 lojas); trocar `vw_mis_sell_out_dcl` e `vw_mis_lojas` (product_dev.geonat) pelas fontes originais |
