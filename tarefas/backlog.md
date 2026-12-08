@@ -1,6 +1,6 @@
 # Backlog
 
-Última atualização: 2026-12-07
+Última atualização: 2026-12-08
 
 > Espelho gerado do Linear (time `AGE`). Não editar à mão: a fonte da verdade é o Linear.
 
@@ -17,6 +17,4 @@
 | AGE-14 | T-0018 · Enviar os e-mails de homologação ao Elias (apps que não são do Bruno) | Validação | P3 | Aguardando usuário | Thiago | — | — | 2026-11-30_sync-tecnica-celula-analitica | Novo fluxo: aprovações vão ao Elias, e não à Larissa |
 | AGE-15 | T-0001 - Ajustes dos IDNs das tabelas de transação do Vision 360 | Dúvida | P3 | Bloqueada | Eu | — | — | — | |
 | AGE-16 | T-0002 - Refatorar Produto Venda Direta GSP | Dúvida | P3 | Bloqueada | Eu | — | — | — | Reapontar origens (migração GSP para Scylla), validar e publicar em PRD |
-| AGE-17 | T-0025 - Vailidação do DQ wf_geonat_pipeline | Validação | P2 | In Review | Eu | 2026-12-07 | — | — | Após deploy dos objetos em DEV, executar as tasks de daquality para validação |
-| AGE-18 | Trocar as duas views intermediárias pelas fontes originais | — | P1 | In Review | Eu | 2026-12-07 | — | — | `vw_mis_sell_out_loja` voltou a funcionar (2.018 lojas); trocar `vw_mis_sell_out_dcl` e `vw_mis_lojas` (product_dev.geonat) pelas fontes originais |
 | AGE-19 | Concluir deploy arquivos manuais | — | Urgent | Em andamento | Eu | — | — | — | Dependendo das autorizações; testar workflow |
