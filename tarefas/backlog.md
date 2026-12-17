@@ -1,6 +1,6 @@
 # Backlog
 
-Última atualização: 2026-12-16
+Última atualização: 2026-12-17
 
 > Espelho gerado do Linear (time `AGE`). Não editar à mão: a fonte da verdade é o Linear.
 
@@ -21,7 +21,6 @@
 | AGE-22 | Analisar filtros do app Geonat: mercado mostra só 2 opções; GV/setor com "código / nome" e campo de busca | Desenvolvimento | P2 | Aguardando usuário | Diogo Pagnot Goncalves | — | specs/cia_geonat.md | 2026-12-08_geonat-geomkt | Apontado pelo Leonardo |
 | AGE-26 | Corrigir o cálculo de mediana por ciclo do Geonat (divergência no Data Quality entre países) e testar com o Sandro | Desenvolvimento | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | O Elias corrige a regra e testa a execução junto com o Sandro |
 | AGE-27 | Receber o e-mail de de acordo do Elias quando o Data Quality do Geonat ficar verde | Validação | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | Depende da correção da mediana por ciclo (AGE-26) |
-| AGE-28 | Atualizar o Diogo sobre a nova estrutura de dados da Espanha no Geonat | Reunião | P3 | A fazer | Eu | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | Informar ao Diogo se houve avanço na preparação da nova estrutura da Espanha |
-| AGE-29 | Verificar o cadastro do Luís no sistema de registros da equipe | Validação | P3 | A fazer | Eu | — | — | 2026-12-14_sync-tecnica-celula-analitica | O Luís substitui a Aline; nome completo virá do Elias |
-| AGE-30 | Apoiar o Thiago no Data Quality se for acionado no grupo | Reunião | P3 | A fazer | Eu | — | — | 2026-12-14_sync-tecnica-celula-analitica | Sob demanda |
+| AGE-28 | Atualizar o Diogo sobre a nova estrutura de dados da Espanha no Geonat | Reunião | P3 | Em andamento | Eu | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | Informar ao Diogo se houve avanço na preparação da nova estrutura da Espanha |
 | AGE-31 | Definir quem alinha com o Diogo as novas visões (indicadores) do Geonat | Dúvida | P3 | A fazer | Eu | — | specs/cia_geonat.md (D-06) | 2026-12-14_sync-tecnica-celula-analitica | Ação ficou sem responsável na reunião |
+| AGE-32 | Melhoria de performance pipeline do Geonat | — | P3 | Standby | Eu | — | — | — | Retomar em: a definir (sem marcação na descrição). Testar num_workers: 8 em dev, reduzir shuffle.partitions, avaliar Spot e Photon |
