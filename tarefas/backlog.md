@@ -1,6 +1,6 @@
 # Backlog
 
-Última atualização: 2026-12-18
+Última atualização: 2026-12-21
 
 > Espelho gerado do Linear (time `AGE`). Não editar à mão: a fonte da verdade é o Linear.
 
