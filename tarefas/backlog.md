@@ -1,6 +1,6 @@
 # Backlog
 
-Última atualização: 2026-12-21
+Última atualização: 2026-12-22
 
 > Espelho gerado do Linear (time `AGE`). Não editar à mão: a fonte da verdade é o Linear.
 
@@ -15,7 +15,7 @@
 | AGE-14 | T-0018 · Enviar os e-mails de homologação ao Elias (apps que não são do Bruno) | Validação | P3 | Aguardando usuário | Thiago | — | — | 2026-11-30_sync-tecnica-celula-analitica | Novo fluxo: aprovações vão ao Elias, e não à Larissa |
 | AGE-15 | T-0001 - Ajustes dos IDNs das tabelas de transação do Vision 360 | Dúvida | P3 | Bloqueada | Eu | — | — | — |  |
 | AGE-16 | T-0002 - Refatorar Produto Venda Direta GSP | Dúvida | P3 | Bloqueada | Eu | — | — | — | Reapontar origens (migração GSP para Scylla), validar e publicar em PRD |
-| AGE-21 | Abrir o deploy da V2 do Geonat | Desenvolvimento | P1 | Aguardando usuário | Eu | 2027-01-04 | specs/cia_geonat.md | 2026-12-08_geonat-geomkt | Deixar o deploy aberto para seguir logo após o deploy dos arquivos manuais. Relacionada a AGE-5 |
+| AGE-21 | Abrir o deploy da V2 do Geonat | Desenvolvimento | P1 | Aguardando usuário | Eu | 2027-01-04 | specs/cia_geonat.md | 2026-12-08_geonat-geomkt | Deixar o deploy aberto para seguir logo após o deploy dos arquivos manuais. Relacionada a AGE-5. Lembrar o Vitor de escolher o TL |
 | AGE-22 | Analisar filtros do app Geonat: mercado mostra só 2 opções; GV/setor com "código / nome" e campo de busca | Desenvolvimento | P2 | Aguardando usuário | Diogo Pagnot Goncalves | — | specs/cia_geonat.md | 2026-12-08_geonat-geomkt | Apontado pelo Leonardo. O Diogo verifica se é do app ou da base; se da base, aciona o Sandro |
 | AGE-26 | Corrigir o cálculo de mediana por ciclo do Geonat (divergência no Data Quality entre países) e testar com o Sandro | Desenvolvimento | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | O Elias corrige a regra e testa a execução junto com o Sandro |
 | AGE-27 | Receber o e-mail de de acordo do Elias quando o Data Quality do Geonat ficar verde | Validação | P2 | Aguardando usuário | Elias | — | specs/cia_geonat.md | 2026-12-14_sync-tecnica-celula-analitica | Depende da correção da mediana por ciclo (AGE-26) |
